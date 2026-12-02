@@ -31,7 +31,7 @@
 
   <h2>What we store</h2>
   <p>We don't store message content, conversation history, or logs. The bot doesn't remember earlier questions, and each question is answered on its own.</p>
-  <p>The one exception is the <strong>Report</strong> button under each answer. If a user presses it, the bot sends the question, the answer, and the reporting user's name to a private channel that only server admins can see, so we can review and fix inaccurate answers. Nothing is sent unless a user presses the button. This data stays inside Discord and isn't shared anywhere else. Admins can delete reports at any time.</p>
+    <p>The one exception is the <strong>Report</strong> button under each answer. If a user presses it, the bot sends the question, the answer the bot gave, and the reporting user's name to a private channel that only server admins can see. We use this only to see what went wrong in an answer and to fix our pre-written knowledge base. Nothing is sent unless a user presses the button. This data stays inside Discord, isn't shared anywhere else, and isn't used to train AI models. Admins can delete reports at any time.</p>
 
   <h2>Third-party services</h2>
   <p>The question text sent to Groq is processed under Groq's own privacy policy: <a href="https://groq.com/privacy-policy">groq.com/privacy-policy</a>. Use of Discord is covered by Discord's policies, linked below.</p>
