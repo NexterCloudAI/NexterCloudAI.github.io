@@ -13,6 +13,7 @@
   <div class="channel"><img class="logo" src="/avatar.png" alt=""><span class="hash">#</span><span>privacy-policy</span></div>
   <div class="nav">
     <a href="/">Home</a>
+    <a href="/demo/">Demo</a>
     <a href="/privacy/">Privacy</a>
   </div>
 </div>
@@ -23,16 +24,17 @@
   <p>NexterCloud AI is a Discord bot used only in the NexterCloud server.</p>
 
   <h2>What the bot reads</h2>
-  <p>The bot reads the text of messages that use its command prefix (<code>nx.</code>) so it can understand a question and reply. It does not read or act on other messages.</p>
+  <p>The bot reads the text of messages that use its command prefix (<code>nx.</code>) so it can understand a question and reply. All other messages are ignored and not stored.</p>
 
   <h2>How it's used</h2>
-  <p>Message text is used only to generate a reply. To do this, the text is sent to a third-party AI service (Groq API). Answers also draw on the bot's FAQ/knowledge base, which doesn't contain user messages.</p>
+  <p>Message text is used only to generate a reply. To do this, the question is sent to a third-party AI service (Groq API). Answers also draw on the bot's FAQ/knowledge base, which doesn't contain user messages.</p>
 
   <h2>What we store</h2>
-  <p>We don't store message content, conversation history, or logs. The bot doesn't remember earlier questions, and each question is answered on its own. Nothing from users is saved.</p>
+  <p>We don't store message content, conversation history, or logs. The bot doesn't remember earlier questions, and each question is answered on its own.</p>
+  <p>The one exception is the <strong>Report</strong> button under each answer. If a user presses it, the bot sends the question, the answer, and the reporting user's name to a private channel that only server admins can see, so we can review and fix inaccurate answers. Nothing is sent unless a user presses the button. This data stays inside Discord and isn't shared anywhere else. Admins can delete reports at any time.</p>
 
   <h2>Third-party services</h2>
-  <p>Message text sent to Groq is processed under Groq's own privacy policy: <a href="https://groq.com/privacy-policy">groq.com/privacy-policy</a>. Use of Discord is covered by Discord's policies, linked below.</p>
+  <p>The question text sent to Groq is processed under Groq's own privacy policy: <a href="https://groq.com/privacy-policy">groq.com/privacy-policy</a>. Use of Discord is covered by Discord's policies, linked below.</p>
 
   <h2>AI training</h2>
   <p>We don't use message content to train AI models, and we don't sell or share it with anyone except the AI service above, which is used to generate replies.</p>
@@ -41,7 +43,7 @@
   <p>The bot follows Discord's Terms of Service and is not intended for anyone under Discord's minimum age requirement.</p>
 
   <h2>Deletion requests</h2>
-  <p>If you have questions or want any data about you removed, message <strong>kashanshaikh1</strong> on Discord.</p>
+  <p>If you have questions or want any data about you removed, including a report you sent, message <strong>kashanshaikh1</strong> on Discord.</p>
 
   <h2>Changes</h2>
   <p>We may update this policy. The date above shows the latest version.</p>
