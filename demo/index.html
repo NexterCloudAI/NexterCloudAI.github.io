@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#313338">
+<title>NexterCloud AI Demo</title>
+<link rel="icon" href="/avatar.png">
+<link rel="stylesheet" href="/style.css">
+<style>
+.video-box { margin-top: 16px; background: #1e1f22; border-radius: 8px; overflow: hidden; }
+.video-box video { display: block; width: 100%; max-height: 80vh; background: #000; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="channel"><img class="logo" src="/avatar.png" alt=""><span class="hash">#</span><span>demo</span></div>
+  <div class="nav">
+    <a href="/">Home</a>
+    <a href="/privacy/">Privacy</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <h1>NexterCloud AI Demo</h1>
+  <p class="muted">See the bot in action inside our Discord server.</p>
+
+  <div class="video-box">
+    <video controls playsinline preload="metadata">
+      <source src="/demo.mp4" type="video/mp4">
+      Your browser doesn't support video playback.
+    </video>
+  </div>
+
+  <h2>What this video shows</h2>
+  <div class="card">
+    <div class="embed-title">How the bot works</div>
+    <div class="embed-text">A member asks a question with <code>nx.ask</code> and the bot replies using our knowledge base. Messages without the <code>nx.</code> prefix are ignored and nothing is stored.</div>
+  </div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="/">Back to home</a>
+    <a class="btn btn-secondary" href="/privacy/">Privacy Policy</a>
+  </div>
+
+  <hr>
+  <div class="footer">
+    <p>Not affiliated with or endorsed by Discord Inc.</p>
+  </div>
+</div>
+</body>
+</html>
