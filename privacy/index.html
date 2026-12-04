@@ -20,18 +20,19 @@
 
 <div class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: December 3, 2026</p>
+  <p class="muted">Last updated: December 4, 2026</p>
   <p>NexterCloud AI is a Discord bot used only in the NexterCloud server.</p>
 
   <h2>What the bot reads</h2>
-  <p>The bot reads the text of messages that use its command prefix (<code>nx.</code>) so it can understand a question and reply. All other messages are ignored and not stored.</p>
+  <p>The bot reads message text to find questions meant for it. In most channels it only responds to messages that start with its command prefix (<code>nx.</code>) or the short triggers <code>ai</code> and <code>ask</code>. In the designated AI chat channel it answers every message posted there. All other messages are ignored and not stored.</p>
 
   <h2>How it's used</h2>
-  <p>Message text is used only to generate a reply. To do this, the question is sent to a third-party AI service (Groq API). Answers also draw on the bot's FAQ/knowledge base, which doesn't contain user messages.</p>
+  <p>Message text meant for the bot (a command, or any message in the AI chat channel) is used only to generate a reply. To do this, the question is sent to a third-party AI service (Groq API). Answers also draw on the bot's FAQ/knowledge base, which is written by our admins and doesn't contain user messages.</p>
 
   <h2>What we store</h2>
-  <p>We don't store message content, conversation history, or logs. The bot doesn't remember earlier questions, and each question is answered on its own.</p>
-    <p>The one exception is the <strong>Report</strong> button under each answer. If a user presses it, the bot sends the question, the answer the bot gave, and the reporting user's name to a private channel that only server admins can see. We use this only to see what went wrong in an answer and to fix our pre-written knowledge base. Nothing is sent unless a user presses the button. This data stays inside Discord, isn't shared anywhere else, and isn't used to train AI models. Admins can delete reports at any time.</p>
+  <p>We don't keep questions, answers, conversation history, or logs. Each question is answered on its own. For about a minute after an answer is sent, the question and answer are held in the bot's memory so the Report button can work, then they are discarded.</p>
+  <p>If a user presses the <strong>Report</strong> button, the question, the answer the bot gave, and the reporting user's Discord ID and username are saved in the bot's database and sent to a private channel that only server admins can see. We use them only to see what went wrong in an answer and to fix our pre-written knowledge base. Reports aren't shared anywhere else and aren't used to train AI models. To have a report removed, message <strong>kashanshaikh1</strong> on Discord.</p>
+  <p>If an admin blocks a user from the bot, that user's Discord ID, username, and the reason for the block are stored.</p>
 
   <h2>Third-party services</h2>
   <p>The question text sent to Groq is processed under Groq's own privacy policy: <a href="https://groq.com/privacy-policy">groq.com/privacy-policy</a>. Use of Discord is covered by Discord's policies, linked below.</p>
